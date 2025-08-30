@@ -1,0 +1,14 @@
+D:\C#\LauzLab3\LauzLab3\bin\Debug\net9.0-windows\LauzLab3.exe
+D:\C#\LauzLab3\LauzLab3\bin\Debug\net9.0-windows\LauzLab3.deps.json
+D:\C#\LauzLab3\LauzLab3\bin\Debug\net9.0-windows\LauzLab3.runtimeconfig.json
+D:\C#\LauzLab3\LauzLab3\bin\Debug\net9.0-windows\LauzLab3.dll
+D:\C#\LauzLab3\LauzLab3\bin\Debug\net9.0-windows\LauzLab3.pdb
+D:\C#\LauzLab3\LauzLab3\obj\Debug\net9.0-windows\LauzLab3.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\LauzLab3\LauzLab3\obj\Debug\net9.0-windows\LauzLab3.AssemblyInfoInputs.cache
+D:\C#\LauzLab3\LauzLab3\obj\Debug\net9.0-windows\LauzLab3.AssemblyInfo.cs
+D:\C#\LauzLab3\LauzLab3\obj\Debug\net9.0-windows\LauzLab3.csproj.CoreCompileInputs.cache
+D:\C#\LauzLab3\LauzLab3\obj\Debug\net9.0-windows\LauzLab3.dll
+D:\C#\LauzLab3\LauzLab3\obj\Debug\net9.0-windows\refint\LauzLab3.dll
+D:\C#\LauzLab3\LauzLab3\obj\Debug\net9.0-windows\LauzLab3.pdb
+D:\C#\LauzLab3\LauzLab3\obj\Debug\net9.0-windows\LauzLab3.genruntimeconfig.cache
+D:\C#\LauzLab3\LauzLab3\obj\Debug\net9.0-windows\ref\LauzLab3.dll
